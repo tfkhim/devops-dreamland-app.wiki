@@ -1,1 +1,7 @@
-Welcome to the devops-dreamland-app wiki!
+```mermaid
+  graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
